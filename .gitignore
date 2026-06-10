@@ -1,0 +1,35 @@
+# Carpetas del vault
+raw/
+wiki/
+vitacora.md
+
+# Configuración de Obsidian
+.obsidian/
+
+# Variables de entorno
+.env
+
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Node
+node_modules/
+
+# Editores
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Windows
+Thumbs.db
+
+CLAUDE.MD
+
+Leeme.txt
